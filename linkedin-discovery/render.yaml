@@ -1,0 +1,47 @@
+services:
+  - type: web
+    name: edxso-signal-desk
+    runtime: node
+    plan: starter
+    region: singapore
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/ready
+    disk:
+      name: edxso-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_DIR
+        value: /var/data
+      - key: RETENTION_DAYS
+        value: "30"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: ENABLE_HSTS
+        value: "1"
+      - key: LOG_FORMAT
+        value: json
+      - key: AUDIT_LOG
+        value: /var/data/audit.log
+      - key: AUDIT_RETENTION_DAYS
+        value: "90"
+      # Set these in the Render dashboard. The app refuses to start in
+      # production without credentials (or an explicit public-demo opt-in).
+      - key: AUTH_USERNAME
+        sync: false
+      - key: AUTH_PASSWORD
+        sync: false
+      - key: AUTH_BEARER_TOKEN
+        sync: false
+      # Optional: enable LLM classification and neural embeddings.
+      # - key: LLM_API_KEY
+      #   sync: false
+      # - key: LLM_MODEL
+      #   value: gpt-4o-mini

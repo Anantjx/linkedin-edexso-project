@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EDXSO · School Influencer Discovery</title>
+    <meta
+      name="description"
+      content="Turn a phrase like K12 B2B Sales into recent LinkedIn posts, every commenter, and an AI-ranked, explained shortlist of school-ecosystem influencers."
+    />
+    <meta name="theme-color" content="#070b12" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1220'/%3E%3Cpath d='M16 6l8 10-8 10-8-10z' fill='%235b9dff'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="aura" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="EDXSO Signal Desk home">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <span class="brand-text">
+          <strong>EDXSO</strong>
+          <span>Signal Desk</span>
+        </span>
+      </a>
+      <div class="topbar-right">
+        <span class="pill" id="ai-pill">Analysis · deterministic</span>
+        <span class="pill pill-quiet" id="env-pill">Local · no auth</span>
+        <span class="pill pill-quiet" id="retention-pill">Retention · 30 days</span>
+        <a class="topbar-link" href="#methodology">How it works</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> School-ecosystem influencer discovery</p>
+          <h1>Find the people who shape <em>school</em> decisions.</h1>
+          <p class="lede">
+            Start with a phrase, not a profile. The tool finds recent posts, extracts every commenter,
+            and ranks the ones with real influence across schools — with a traceable reason for every match.
+          </p>
+          <div class="hero-points">
+            <span>Phrase → posts</span>
+            <span>Posts → people</span>
+            <span>People → priorities</span>
+          </div>
+        </div>
+
+        <form class="search-card" id="search-form" autocomplete="off">
+          <div class="field-row">
+            <label class="sr-only" for="phrase">Search phrase</label>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">⌕</span>
+              <input
+                id="phrase"
+                name="phrase"
+                type="text"
+                placeholder="Try “K12 B2B Sales”"
+                maxlength="140"
+                required
+                aria-describedby="mode-hint"
+              />
+            </div>
+            <button class="btn-primary" id="run-btn" type="submit">
+              <span class="btn-label">Run discovery</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="suggestions" id="suggestions" aria-label="Example phrases"></div>
+
+          <div class="mode-row">
+            <div class="mode-toggle" role="radiogroup" aria-label="Data source">
+              <button type="button" class="mode-btn active" data-mode="demo" role="radio" aria-checked="true">
+                Demo dataset
+              </button>
+              <button type="button" class="mode-btn" data-mode="supplied" role="radio" aria-checked="false">
+                Supplied capture
+              </button>
+            </div>
+            <p class="mode-hint" id="mode-hint">
+              Labelled synthetic data · works offline · safe for the demo
+            </p>
+          </div>
+
+          <div class="supplied-panel" id="supplied-panel" hidden>
+            <div class="supplied-actions">
+              <label class="btn-ghost btn-file">
+                Choose JSON file
+                <input type="file" id="capture-file" accept=".json,application/json" />
+              </label>
+              <button type="button" class="btn-ghost" id="load-sample">Load example capture</button>
+              <span class="capture-status" id="capture-status">No capture loaded</span>
+            </div>
+            <label class="sr-only" for="capture-text">Capture JSON</label>
+            <textarea
+              id="capture-text"
+              spellcheck="false"
+              placeholder='Paste a capture of posts and comments:&#10;{ "source": { "label": "…", "accessMethod": "…" }, "posts": [ … ] }'
+            ></textarea>
+            <p class="micro">
+              Use a capture you are authorised to process. Nothing is fetched from LinkedIn by this app.
+              Runs are held locally for <span id="retention-days">30</span> days.
+            </p>
+          </div>
+
+          <div class="run-meta">
+            <span><strong>5</strong> recent posts</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span><strong>All</strong> commenters, de-duplicated</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span><strong>AI</strong> ranked + explained</span>
+          </div>
+        </form>
+      </section>
+
+      <section class="compliance" aria-label="Data access note">
+        <span class="compliance-mark" aria-hidden="true">§</span>
+        <p>
+          <strong>Compliant by design.</strong>
+          <span id="compliance-text">
+            No LinkedIn login, scraping, CAPTCHA or rate-limit bypass. Runs use a labelled demo dataset,
+            a capture you supply, or a licensed provider you configure.
+          </span>
+        </p>
+      </section>
+
+      <section class="preview" id="preview" aria-label="What you get">
+        <article class="preview-card">
+          <span class="preview-index">01</span>
+          <h3>Discover the conversation</h3>
+          <p>Five recent posts that contain the phrase, with author, date, URL and a snippet you can verify.</p>
+        </article>
+        <article class="preview-card">
+          <span class="preview-index">02</span>
+          <h3>Extract every commenter</h3>
+          <p>Profiles are de-duplicated across posts, and every person stays traceable to the posts they commented on.</p>
+        </article>
+        <article class="preview-card">
+          <span class="preview-index">03</span>
+          <h3>Rank what matters</h3>
+          <p>Professional context is embedded and scored against school-ecosystem signals, then explained in plain language.</p>
+        </article>
+      </section>
+
+      <section class="pipeline-panel" id="pipeline" hidden aria-label="Pipeline progress">
+        <div class="pipeline-head">
+          <div>
+            <p class="eyebrow">Live pipeline</p>
+            <h2 id="pipeline-title">Running discovery…</h2>
+          </div>
+          <span class="pipeline-run" id="pipeline-run"></span>
+        </div>
+        <ol class="pipeline-steps" id="pipeline-steps"></ol>
+      </section>
+
+      <div class="error-banner" id="error-banner" hidden role="alert">
+        <strong>Run failed.</strong>
+        <span id="error-message"></span>
+      </div>
+
+      <div class="synthetic-banner" id="synthetic-banner" hidden>
+        <span class="synthetic-mark">DEMO</span>
+        <p>
+          <strong>Synthetic dataset.</strong>
+          <span id="synthetic-text">
+            Names, organisations and links are fictional and use the reserved domain demo.invalid.
+            No real LinkedIn data was accessed. Do not contact anyone in this run.
+          </span>
+        </p>
+      </div>
+
+      <section id="results" hidden>
+        <div class="run-head">
+          <div>
+            <p class="eyebrow">Run results</p>
+            <h2 id="run-title">—</h2>
+            <p class="run-sub" id="run-sub"></p>
+          </div>
+          <div class="exports" aria-label="Exports">
+            <a class="btn-ghost" id="export-csv" href="#" download>Results CSV</a>
+            <a class="btn-ghost" id="export-trace" href="#" download>Traceability CSV</a>
+            <a class="btn-ghost" id="export-json" href="#" download>JSON</a>
+          </div>
+        </div>
+
+        <div class="stats-grid" id="stats"></div>
+
+        <div class="tabs" role="tablist" aria-label="Result views">
+          <button class="tab active" data-tab="people" role="tab" aria-selected="true">
+            Ranked people <span class="tab-count" id="people-count">0</span>
+          </button>
+          <button class="tab" data-tab="posts" role="tab" aria-selected="false">
+            Posts &amp; comments <span class="tab-count" id="posts-count">0</span>
+          </button>
+          <button class="tab" data-tab="method" role="tab" aria-selected="false">Methodology</button>
+        </div>
+
+        <div class="tab-panel" id="tab-people">
+          <div class="filters">
+            <div class="filter-chips" id="tier-filters" role="group" aria-label="Filter by tier"></div>
+            <label class="sr-only" for="people-search">Filter people</label>
+            <input id="people-search" type="search" placeholder="Filter by name, role, school…" />
+          </div>
+          <div class="people-list" id="people-list"></div>
+          <p class="empty-filter" id="empty-filter" hidden>No people match this filter.</p>
+        </div>
+
+        <div class="tab-panel" id="tab-posts" hidden>
+          <div class="posts-list" id="posts-list"></div>
+        </div>
+
+        <div class="tab-panel" id="tab-method" hidden>
+          <div class="method-grid" id="method-grid"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>
+        <strong>EDXSO Signal Desk</strong>
+        <span>Phrase → posts → people → priorities.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#methodology">Methodology</a>
+        <a href="/api/config" target="_blank" rel="noreferrer">API config</a>
+        <span>Synthetic demo data · no LinkedIn automation</span>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+app = "edxso-signal-desk"
+primary_region = "bom"
+
+[build]
+
+[env]
+  NODE_ENV = "production"
+  HOST = "0.0.0.0"
+  PORT = "3000"
+  DATA_DIR = "/app/data"
+  TRUST_PROXY = "1"
+  ENABLE_HSTS = "1"
+  LOG_FORMAT = "json"
+  AUDIT_LOG = "/app/data/audit.log"
+  AUDIT_RETENTION_DAYS = "90"
+  RETENTION_DAYS = "30"
+  # Credentials are secrets, never committed:
+  #   fly secrets set AUTH_USERNAME=admin AUTH_PASSWORD='<32+ random chars>' AUTH_BEARER_TOKEN='<random>'
+  # Without them the app refuses to start in production.
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["app"]
+
+[[mounts]]
+  source = "edxso_data"
+  destination = "/app/data"
+
+[checks.alive]
+  type = "http"
+  port = 3000
+  path = "/api/health"
+  interval = "30s"
+  timeout = "5s"
+  grace_period = "10s"
+
+[checks.ready]
+  type = "http"
+  port = 3000
+  path = "/api/ready"
+  interval = "30s"
+  timeout = "5s"
+  grace_period = "10s"

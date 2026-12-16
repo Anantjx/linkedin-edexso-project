@@ -1,0 +1,143 @@
+{
+  "source": {
+    "label": "Example supplied capture (synthetic)",
+    "accessMethod": "Manual JSON capture supplied by the operator",
+    "capturedAt": "2026-12-14T09:30:00.000Z",
+    "notes": "Format example only. Every person and organisation here is fictional and uses example.com URLs. Replace with a capture you are authorised to use."
+  },
+  "posts": [
+    {
+      "id": "sample-post-1",
+      "url": "https://example.com/posts/school-erp-procurement-2026",
+      "author": {
+        "name": "[Sample] Author One",
+        "profileUrl": "https://example.com/in/sample-author-one",
+        "headline": "Growth lead, school software"
+      },
+      "postedAt": "2026-12-11T08:00:00.000Z",
+      "snippet": "What K12 B2B sales teams get wrong about school ERP procurement: the academic director signs off, the trust pays, and the principal runs the pilot.",
+      "isSynthetic": true,
+      "comments": [
+        {
+          "author": {
+            "name": "[Sample] Rhea Kapoor",
+            "profileUrl": "https://example.com/in/sample-rhea-kapoor",
+            "headline": "Former Principal | Education Consultant",
+            "role": "Education Consultant",
+            "organisation": "Independent school advisory",
+            "location": "Pune, Maharashtra",
+            "about": "Ex-principal of a CBSE school. Now advise eight schools on academic operations, teacher development and edtech procurement."
+          },
+          "text": "This matches my experience across eight schools. The pilot succeeds or fails on teacher training, not on the software demo.",
+          "commentedAt": "2026-12-13T10:15:00.000Z"
+        },
+        {
+          "author": {
+            "name": "[Sample] Devansh Shah",
+            "profileUrl": "https://example.com/in/sample-devansh-shah",
+            "headline": "Trustee, three-school education trust",
+            "role": "Trustee",
+            "organisation": "Sample Education Trust",
+            "location": "Ahmedabad, Gujarat",
+            "about": "Trustee overseeing budgets and vendor empanelment for three K-12 schools."
+          },
+          "text": "We only evaluate ERP vendors once a year, before the budget session. Sales teams that miss that window wait twelve months.",
+          "commentedAt": "2026-12-13T16:40:00.000Z"
+        },
+        {
+          "author": {
+            "name": "[Sample] Nikhil Verma",
+            "profileUrl": "https://example.com/in/sample-nikhil-verma",
+            "headline": "Account Executive, K12 SaaS",
+            "role": "Account Executive",
+            "organisation": "Sample Learning Cloud",
+            "location": "Bengaluru, Karnataka",
+            "about": "Sell assessment software to schools in South India."
+          },
+          "text": "Useful framing. Any tips for getting into the budget session early?",
+          "commentedAt": "2026-12-14T06:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "sample-post-2",
+      "url": "https://example.com/posts/scaling-a-school-network",
+      "author": {
+        "name": "[Sample] Author Two",
+        "profileUrl": "https://example.com/in/sample-author-two",
+        "headline": "Founder, school network"
+      },
+      "postedAt": "2026-12-09T07:30:00.000Z",
+      "snippet": "Scaling from two to nine schools taught us that K12 B2B sales is really change management. Central buying only works when principals still own adoption.",
+      "isSynthetic": true,
+      "comments": [
+        {
+          "author": {
+            "name": "[Sample] Rhea Kapoor",
+            "profileUrl": "https://example.com/in/sample-rhea-kapoor",
+            "headline": "Former Principal | Education Consultant",
+            "role": "Education Consultant",
+            "organisation": "Independent school advisory",
+            "location": "Pune, Maharashtra",
+            "about": "Ex-principal of a CBSE school. Now advise eight schools on academic operations, teacher development and edtech procurement."
+          },
+          "text": "Central buying without principal buy-in is how you get shelfware. I insist on a school-level champion in every rollout I advise.",
+          "commentedAt": "2026-12-10T11:20:00.000Z"
+        },
+        {
+          "author": {
+            "name": "[Sample] Aisha Khan",
+            "profileUrl": "https://example.com/in/sample-aisha-khan",
+            "headline": "Director of Schools, five-campus group",
+            "role": "Director of Schools",
+            "organisation": "Sample Schools Group",
+            "location": "Lucknow, Uttar Pradesh",
+            "about": "Responsible for academic operations across five campuses and the group's vendor decisions."
+          },
+          "text": "Exactly. We now run a 30-day adoption review after every purchase. It changed which vendors we renew.",
+          "commentedAt": "2026-12-12T05:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "sample-post-3",
+      "url": "https://example.com/posts/admissions-funnel-k12-sales",
+      "author": {
+        "name": "[Sample] Author Three",
+        "profileUrl": "https://example.com/in/sample-author-three",
+        "headline": "Admissions consultant"
+      },
+      "postedAt": "2026-12-05T04:00:00.000Z",
+      "snippet": "Your admissions funnel is a sales funnel. K12 B2B sales teams selling to schools should study how schools sell to parents.",
+      "isSynthetic": true,
+      "comments": [
+        {
+          "author": {
+            "name": "[Sample] Devansh Shah",
+            "profileUrl": "https://example.com/in/sample-devansh-shah",
+            "headline": "Trustee, three-school education trust",
+            "role": "Trustee",
+            "organisation": "Sample Education Trust",
+            "location": "Ahmedabad, Gujarat",
+            "about": "Trustee overseeing budgets and vendor empanelment for three K-12 schools."
+          },
+          "text": "This is why we ask vendors for parent-facing evidence, not just dashboards.",
+          "commentedAt": "2026-12-07T09:10:00.000Z"
+        },
+        {
+          "author": {
+            "name": "[Sample] Meera Joshi",
+            "profileUrl": "https://example.com/in/sample-meera-joshi",
+            "headline": "Independent education researcher",
+            "role": "Researcher",
+            "organisation": "Independent",
+            "location": "Mumbai, Maharashtra",
+            "about": "Research on school admissions and parent decision-making."
+          },
+          "text": "Interesting parallel, though school buying involves more committee members than a parent purchase.",
+          "commentedAt": "2026-12-08T12:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}

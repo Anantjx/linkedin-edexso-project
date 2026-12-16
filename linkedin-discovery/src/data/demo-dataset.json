@@ -1,0 +1,482 @@
+{
+  "datasetId": "edxso-demo-k12-b2b-sales-v1",
+  "label": "Synthetic demo dataset",
+  "isSynthetic": true,
+  "compliance": "Synthetic demonstration data authored for this assignment. Person names, schools, trusts and organisations are fictional. All URLs use the reserved non-routable domain demo.invalid so they cannot be confused with real LinkedIn profiles. No LinkedIn page was accessed, scraped or automated to produce this file.",
+  "phraseTags": ["k12", "k-12", "b2b", "sales", "school", "schools", "education", "edtech", "procurement", "trust", "principal", "pilot"],
+  "posts": [
+    {
+      "id": "post-1",
+      "url": "https://demo.invalid/posts/k12-b2b-sales-cycles-stall-at-principals-office",
+      "author": {
+        "name": "Meera Iyer",
+        "profileUrl": "https://demo.invalid/in/meera-iyer-demo",
+        "headline": "Head of Growth, LearnSpring"
+      },
+      "postedDaysAgo": 3,
+      "snippet": "Most K12 B2B sales teams treat the principal as the buyer. In trust-run schools the buying committee sits elsewhere — and that mismatch is why so many deals stall after a great demo.",
+      "topics": ["sales cycle", "school procurement", "trust buying"],
+      "comments": [
+        {
+          "author": {
+            "name": "Priya Raghunathan",
+            "profileUrl": "https://demo.invalid/in/priya-raghunathan-demo",
+            "headline": "Former Principal | School Leadership Consultant",
+            "role": "School Leadership Consultant (ex-Principal)",
+            "organisation": "Independent advisory",
+            "location": "Bengaluru, Karnataka",
+            "about": "Spent 19 years leading K-12 schools, the last 8 as principal of a CBSE senior secondary school. Now advise school groups on leadership, admissions and vendor partnerships across 14 schools."
+          },
+          "text": "This is exactly where most edtech sales teams lose the deal — the principal is not the budget holder, the trust is. I've watched three vendors this year stall at that handoff.",
+          "commentedDaysAgo": 2.6
+        },
+        {
+          "author": {
+            "name": "Ananya Bose",
+            "profileUrl": "https://demo.invalid/in/ananya-bose-demo",
+            "headline": "Founder & CEO, BrightPath Learning Network (11 schools)",
+            "role": "Founder & CEO",
+            "organisation": "BrightPath Learning Network",
+            "location": "Kolkata, West Bengal",
+            "about": "Built BrightPath from one pre-primary school to a network of 11 K-12 campuses. Currently evaluating AI-assisted learning and assessment tools for the group."
+          },
+          "text": "We moved budget approval from principals to the group office for exactly this reason. Sales teams that map the trust structure close twice as fast.",
+          "commentedDaysAgo": 2.2
+        },
+        {
+          "author": {
+            "name": "Arjun Malhotra",
+            "profileUrl": "https://demo.invalid/in/arjun-malhotra-demo",
+            "headline": "Enterprise Account Executive, K12 SaaS",
+            "role": "Enterprise Account Executive",
+            "organisation": "Classroom Cloud (K12 SaaS)",
+            "location": "Gurugram, Haryana",
+            "about": "Selling learning management and assessment software to CBSE and ICSE schools in North India. Carry a quarterly quota, work with channel partners."
+          },
+          "text": "Useful thread. We keep losing deals at the trust level — any playbook for mapping trustees before the first demo?",
+          "commentedDaysAgo": 1.8
+        },
+        {
+          "author": {
+            "name": "Sneha Pillai",
+            "profileUrl": "https://demo.invalid/in/sneha-pillai-demo",
+            "headline": "Education Consultant | Ex-Principal | School Turnaround Advisor",
+            "role": "School Turnaround Consultant",
+            "organisation": "Pillai Education Advisory",
+            "location": "Kochi, Kerala",
+            "about": "Ex-principal turned turnaround consultant for low-fee private schools. Have led academic and financial restructuring across 9 schools in Kerala and Tamil Nadu."
+          },
+          "text": "The principal's office is not the gatekeeper — the managing committee is. I've seen a 40-lakh deal die in a committee meeting with no vendor present.",
+          "commentedDaysAgo": 1.2
+        },
+        {
+          "author": {
+            "name": "Meghna Rao",
+            "profileUrl": "https://demo.invalid/in/meghna-rao-demo",
+            "headline": "Head of Partnerships, School ERP platform",
+            "role": "Head of Partnerships",
+            "organisation": "SchoolLedger ERP",
+            "location": "Bengaluru, Karnataka",
+            "about": "Build channel and reseller partnerships with school consultants and regional education groups. Previously led admissions growth for a K-12 chain."
+          },
+          "text": "Trust-level buying is the whole game. We route every enterprise deal through a partner who already sits on those committees.",
+          "commentedDaysAgo": 0.6
+        },
+        {
+          "author": {
+            "name": "Ritu Sharma",
+            "profileUrl": "https://demo.invalid/in/ritu-sharma-demo",
+            "headline": "Board Member & Trustee, Vidya Foundation | Four schools",
+            "role": "Trustee",
+            "organisation": "Vidya Foundation",
+            "location": "Lucknow, Uttar Pradesh",
+            "about": "Trustee of an education foundation running four schools for first-generation learners. Member of the foundation's finance and audit committee."
+          },
+          "text": "Our foundation takes vendor decisions in the board meeting, twice a year. Timing the sales cycle to that calendar matters more than the pitch.",
+          "commentedDaysAgo": 2.2
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "url": "https://demo.invalid/posts/twelve-school-deals-k12-b2b-sales-playbook",
+      "author": {
+        "name": "Rohan Deshpande",
+        "profileUrl": "https://demo.invalid/in/rohan-deshpande-demo",
+        "headline": "VP Sales, SchoolOS"
+      },
+      "postedDaysAgo": 5,
+      "snippet": "Twelve school deals in one quarter, and none of them closed the way our SaaS playbook said they would. A field note on K12 B2B sales: trust-level budgets, academic calendars, and pilots that actually convert.",
+      "topics": ["k12 b2b sales", "playbook", "school deals"],
+      "comments": [
+        {
+          "author": {
+            "name": "Vikram Shetty",
+            "profileUrl": "https://demo.invalid/in/vikram-shetty-demo",
+            "headline": "Trustee, Sri Vidya Education Trust | Six K-12 schools",
+            "role": "Trustee",
+            "organisation": "Sri Vidya Education Trust",
+            "location": "Hyderabad, Telangana",
+            "about": "Second-generation trustee of a trust running six CBSE schools across Telangana and Andhra Pradesh. Oversee capital projects, vendor empanelment and academic audits."
+          },
+          "text": "Six schools, one budget committee. Any K12 B2B sales team that shows up with a per-school price gets sent back. We buy group-wide or not at all.",
+          "commentedDaysAgo": 3.2
+        },
+        {
+          "author": {
+            "name": "Ananya Bose",
+            "profileUrl": "https://demo.invalid/in/ananya-bose-demo",
+            "headline": "Founder & CEO, BrightPath Learning Network (11 schools)",
+            "role": "Founder & CEO",
+            "organisation": "BrightPath Learning Network",
+            "location": "Kolkata, West Bengal",
+            "about": "Built BrightPath from one pre-primary school to a network of 11 K-12 campuses. Currently evaluating AI-assisted learning and assessment tools for the group."
+          },
+          "text": "The playbook I'd add: pilot pricing must include teacher training. Otherwise adoption dies in week three.",
+          "commentedDaysAgo": 3.9
+        },
+        {
+          "author": {
+            "name": "Imran Khan",
+            "profileUrl": "https://demo.invalid/in/imran-khan-demo",
+            "headline": "Director of Schools, Greenfield Education Group",
+            "role": "Director of Schools",
+            "organisation": "Greenfield Education Group",
+            "location": "Pune, Maharashtra",
+            "about": "Responsible for academic and operational performance of five schools. Interface between school principals and the group's procurement and finance teams."
+          },
+          "text": "Group-wide buying is the only way to get a sane price. We consolidated 14 vendor contracts last year.",
+          "commentedDaysAgo": 4.5
+        },
+        {
+          "author": {
+            "name": "Rakesh Agarwal",
+            "profileUrl": "https://demo.invalid/in/rakesh-agarwal-demo",
+            "headline": "Owner, Agarwal Public School | Chair, District Schools Association",
+            "role": "School Owner",
+            "organisation": "Agarwal Public School",
+            "location": "Jaipur, Rajasthan",
+            "about": "Own and run a K-12 school with 2,300 students. Chair a district association of 60+ private schools and advise peers on admissions and infrastructure."
+          },
+          "text": "Association meetings are where half the school deals in Rajasthan actually start. Relationships first, pricing later.",
+          "commentedDaysAgo": 2.4
+        },
+        {
+          "author": {
+            "name": "Sneha Pillai",
+            "profileUrl": "https://demo.invalid/in/sneha-pillai-demo",
+            "headline": "Education Consultant | Ex-Principal | School Turnaround Advisor",
+            "role": "School Turnaround Consultant",
+            "organisation": "Pillai Education Advisory",
+            "location": "Kochi, Kerala",
+            "about": "Ex-principal turned turnaround consultant for low-fee private schools. Have led academic and financial restructuring across 9 schools in Kerala and Tamil Nadu."
+          },
+          "text": "Would add: bring the academic and finance heads into the same room by the second meeting. Saves months.",
+          "commentedDaysAgo": 1.9
+        },
+        {
+          "author": {
+            "name": "Alok Menon",
+            "profileUrl": "https://demo.invalid/in/alok-menon-demo",
+            "headline": "Founder, SchoolLeads.ai — helping edtech teams reach school decision-makers",
+            "role": "Founder",
+            "organisation": "SchoolLeads.ai",
+            "location": "Bengaluru, Karnataka",
+            "about": "Run a data and research service mapping school decision-makers across India for edtech and education companies. Work with 20+ school groups."
+          },
+          "text": "The trust mapping step is underrated. Our data shows 60% of K12 deals involve three or more stakeholders.",
+          "commentedDaysAgo": 1.1
+        },
+        {
+          "author": {
+            "name": "Tanya Grover",
+            "profileUrl": "https://demo.invalid/in/tanya-grover-demo",
+            "headline": "Fitness Coach & Nutritionist",
+            "role": "Fitness Coach",
+            "organisation": "Independent",
+            "location": "New Delhi",
+            "about": "Strength coaching and nutrition plans for busy professionals. Interested in productivity and business growth content."
+          },
+          "text": "Great post, saving this for the sales folks I know. Very useful breakdown.",
+          "commentedDaysAgo": 0.5
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "url": "https://demo.invalid/posts/school-procurement-is-not-enterprise-procurement",
+      "author": {
+        "name": "Kavita Nair",
+        "profileUrl": "https://demo.invalid/in/kavita-nair-demo",
+        "headline": "School Growth Advisor, Nair Education Advisory"
+      },
+      "postedDaysAgo": 8,
+      "snippet": "School procurement is not enterprise procurement. A former principal's view on tenders, committee approvals, and why K12 B2B sales teams lose deals that the cheapest quote should have won.",
+      "topics": ["school procurement", "tenders", "school leadership"],
+      "comments": [
+        {
+          "author": {
+            "name": "Priya Raghunathan",
+            "profileUrl": "https://demo.invalid/in/priya-raghunathan-demo",
+            "headline": "Former Principal | School Leadership Consultant",
+            "role": "School Leadership Consultant (ex-Principal)",
+            "organisation": "Independent advisory",
+            "location": "Bengaluru, Karnataka",
+            "about": "Spent 19 years leading K-12 schools, the last 8 as principal of a CBSE senior secondary school. Now advise school groups on leadership, admissions and vendor partnerships across 14 schools."
+          },
+          "text": "Procurement in trust-run schools runs on relationships and committee approvals, not on SaaS playbooks. Happy to compare notes with anyone selling into multi-school trusts.",
+          "commentedDaysAgo": 7.2
+        },
+        {
+          "author": {
+            "name": "Lakshmi Venkatesan",
+            "profileUrl": "https://demo.invalid/in/lakshmi-venkatesan-demo",
+            "headline": "School Consultant | Curriculum & Teacher Development",
+            "role": "Education Consultant",
+            "organisation": "Independent practice",
+            "location": "Chennai, Tamil Nadu",
+            "about": "Consultant to 30+ schools on curriculum design, teacher development and board readiness. Former academic coordinator and CBSE resource person."
+          },
+          "text": "Well put. In most of the 30-odd schools I work with, the academic director and the trustee decide together — miss either and the file sits in a drawer.",
+          "commentedDaysAgo": 6.4
+        },
+        {
+          "author": {
+            "name": "Neha Kulkarni",
+            "profileUrl": "https://demo.invalid/in/neha-kulkarni-demo",
+            "headline": "Academic Coordinator, Podar International School",
+            "role": "Academic Coordinator",
+            "organisation": "Podar International School",
+            "location": "Mumbai, Maharashtra",
+            "about": "Coordinate curriculum and teacher training for grades 6-10. Evaluate classroom technology for the academic team."
+          },
+          "text": "From inside a school: the coordinator's opinion matters during evaluation, but we are rarely in the final commercial meeting.",
+          "commentedDaysAgo": 5.1
+        },
+        {
+          "author": {
+            "name": "Sneha Pillai",
+            "profileUrl": "https://demo.invalid/in/sneha-pillai-demo",
+            "headline": "Education Consultant | Ex-Principal | School Turnaround Advisor",
+            "role": "School Turnaround Consultant",
+            "organisation": "Pillai Education Advisory",
+            "location": "Kochi, Kerala",
+            "about": "Ex-principal turned turnaround consultant for low-fee private schools. Have led academic and financial restructuring across 9 schools in Kerala and Tamil Nadu."
+          },
+          "text": "This matches what I see across 9 turnaround assignments. Procurement maturity varies wildly between trusts.",
+          "commentedDaysAgo": 4.2
+        },
+        {
+          "author": {
+            "name": "Daniel Fernandes",
+            "profileUrl": "https://demo.invalid/in/daniel-fernandes-demo",
+            "headline": "Partner, EdGrowth Advisors — school M&A and growth",
+            "role": "Partner",
+            "organisation": "EdGrowth Advisors",
+            "location": "Panaji, Goa",
+            "about": "Advisory for education groups on acquisitions, market entry and growth. Work with promoters and school owners evaluating expansion into new cities."
+          },
+          "text": "Procurement behaviour is one of the first things we diligence when a school group is acquiring. Great framing.",
+          "commentedDaysAgo": 3.6
+        },
+        {
+          "author": {
+            "name": "Sunita Deshmukh",
+            "profileUrl": "https://demo.invalid/in/sunita-deshmukh-demo",
+            "headline": "Principal, St. Xavier's High School",
+            "role": "Principal",
+            "organisation": "St. Xavier's High School",
+            "location": "Nagpur, Maharashtra",
+            "about": "Principal of a 1,800-student CBSE school. Final academic approver for classroom technology and teacher training vendors."
+          },
+          "text": "Speaking as a sitting principal: we want fewer demos and more evidence from schools like ours. Bring references.",
+          "commentedDaysAgo": 3.1
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "url": "https://demo.invalid/posts/hiring-enterprise-aes-k12-b2b-sales",
+      "author": {
+        "name": "Sanjay Kulkarni",
+        "profileUrl": "https://demo.invalid/in/sanjay-kulkarni-demo",
+        "headline": "Director of Sales, EduLedger"
+      },
+      "postedDaysAgo": 11,
+      "snippet": "We are hiring three Enterprise Account Executives for K12 B2B sales. You will own trust-level relationships, not just principal demos. Remote, India.",
+      "topics": ["hiring", "k12 b2b sales", "enterprise sales"],
+      "comments": [
+        {
+          "author": {
+            "name": "Ananya Bose",
+            "profileUrl": "https://demo.invalid/in/ananya-bose-demo",
+            "headline": "Founder & CEO, BrightPath Learning Network (11 schools)",
+            "role": "Founder & CEO",
+            "organisation": "BrightPath Learning Network",
+            "location": "Kolkata, West Bengal",
+            "about": "Built BrightPath from one pre-primary school to a network of 11 K-12 campuses. Currently evaluating AI-assisted learning and assessment tools for the group."
+          },
+          "text": "Always looking for AEs who understand that a school network buys like an enterprise, not like a tuition centre.",
+          "commentedDaysAgo": 10.2
+        },
+        {
+          "author": {
+            "name": "Arjun Malhotra",
+            "profileUrl": "https://demo.invalid/in/arjun-malhotra-demo",
+            "headline": "Enterprise Account Executive, K12 SaaS",
+            "role": "Enterprise Account Executive",
+            "organisation": "Classroom Cloud (K12 SaaS)",
+            "location": "Gurugram, Haryana",
+            "about": "Selling learning management and assessment software to CBSE and ICSE schools in North India. Carry a quarterly quota, work with channel partners."
+          },
+          "text": "Remote-first roles in K12 are rare. Sharing this with two AEs on my team.",
+          "commentedDaysAgo": 8.1
+        },
+        {
+          "author": {
+            "name": "Meghna Rao",
+            "profileUrl": "https://demo.invalid/in/meghna-rao-demo",
+            "headline": "Head of Partnerships, School ERP platform",
+            "role": "Head of Partnerships",
+            "organisation": "SchoolLedger ERP",
+            "location": "Bengaluru, Karnataka",
+            "about": "Build channel and reseller partnerships with school consultants and regional education groups. Previously led admissions growth for a K-12 chain."
+          },
+          "text": "Hiring AEs into K12 without channel support is expensive. Our partner network does most of the trust-level introductions.",
+          "commentedDaysAgo": 7.3
+        },
+        {
+          "author": {
+            "name": "Karan Bhatia",
+            "profileUrl": "https://demo.invalid/in/karan-bhatia-demo",
+            "headline": "Sales Development Representative, K12 EdTech",
+            "role": "Sales Development Representative",
+            "organisation": "EduPulse",
+            "location": "Noida, Uttar Pradesh",
+            "about": "Outbound SDR focused on K-12 schools. Book 12-15 discovery calls a month with principals and coordinators."
+          },
+          "text": "Following — trying to move from SDR into an AE role in K12 this year.",
+          "commentedDaysAgo": 9.4
+        },
+        {
+          "author": {
+            "name": "Alok Menon",
+            "profileUrl": "https://demo.invalid/in/alok-menon-demo",
+            "headline": "Founder, SchoolLeads.ai — helping edtech teams reach school decision-makers",
+            "role": "Founder",
+            "organisation": "SchoolLeads.ai",
+            "location": "Bengaluru, Karnataka",
+            "about": "Run a data and research service mapping school decision-makers across India for edtech and education companies. Work with 20+ school groups."
+          },
+          "text": "Most K12 AE hiring fails because the role is treated like generic SaaS. School calendars and trust structures need their own onboarding.",
+          "commentedDaysAgo": 6.8
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "url": "https://demo.invalid/posts/messy-middle-k12-b2b-sales-pilots",
+      "author": {
+        "name": "Farah Qureshi",
+        "profileUrl": "https://demo.invalid/in/farah-qureshi-demo",
+        "headline": "Founder, PilotWorks Education"
+      },
+      "postedDaysAgo": 13,
+      "snippet": "The messy middle of K12 B2B sales is the pilot. Everyone celebrates the pilot kickoff; almost nobody staffs the six weeks after it. Here is what we changed.",
+      "topics": ["pilots", "k12 b2b sales", "school adoption"],
+      "comments": [
+        {
+          "author": {
+            "name": "Vikram Shetty",
+            "profileUrl": "https://demo.invalid/in/vikram-shetty-demo",
+            "headline": "Trustee, Sri Vidya Education Trust | Six K-12 schools",
+            "role": "Trustee",
+            "organisation": "Sri Vidya Education Trust",
+            "location": "Hyderabad, Telangana",
+            "about": "Second-generation trustee of a trust running six CBSE schools across Telangana and Andhra Pradesh. Oversee capital projects, vendor empanelment and academic audits."
+          },
+          "text": "Pilots are where we test whether a vendor understands our academic calendar. Two of the last four pilots died because rollout clashed with board exams.",
+          "commentedDaysAgo": 10.5
+        },
+        {
+          "author": {
+            "name": "Imran Khan",
+            "profileUrl": "https://demo.invalid/in/imran-khan-demo",
+            "headline": "Director of Schools, Greenfield Education Group",
+            "role": "Director of Schools",
+            "organisation": "Greenfield Education Group",
+            "location": "Pune, Maharashtra",
+            "about": "Responsible for academic and operational performance of five schools. Interface between school principals and the group's procurement and finance teams."
+          },
+          "text": "The pilot-to-contract gap is a trust problem, not a product problem. Vendors disappear after the pilot and wonder why we don't renew.",
+          "commentedDaysAgo": 9.1
+        },
+        {
+          "author": {
+            "name": "Lakshmi Venkatesan",
+            "profileUrl": "https://demo.invalid/in/lakshmi-venkatesan-demo",
+            "headline": "School Consultant | Curriculum & Teacher Development",
+            "role": "Education Consultant",
+            "organisation": "Independent practice",
+            "location": "Chennai, Tamil Nadu",
+            "about": "Consultant to 30+ schools on curriculum design, teacher development and board readiness. Former academic coordinator and CBSE resource person."
+          },
+          "text": "Pilots work when the vendor agrees to a teacher-facing success metric. That is the first question I ask on behalf of my client schools.",
+          "commentedDaysAgo": 11.2
+        },
+        {
+          "author": {
+            "name": "Rakesh Agarwal",
+            "profileUrl": "https://demo.invalid/in/rakesh-agarwal-demo",
+            "headline": "Owner, Agarwal Public School | Chair, District Schools Association",
+            "role": "School Owner",
+            "organisation": "Agarwal Public School",
+            "location": "Jaipur, Rajasthan",
+            "about": "Own and run a K-12 school with 2,300 students. Chair a district association of 60+ private schools and advise peers on admissions and infrastructure."
+          },
+          "text": "Every owner in my association has at least one dead pilot story. Service after the sale is the whole game.",
+          "commentedDaysAgo": 12.1
+        },
+        {
+          "author": {
+            "name": "Daniel Fernandes",
+            "profileUrl": "https://demo.invalid/in/daniel-fernandes-demo",
+            "headline": "Partner, EdGrowth Advisors — school M&A and growth",
+            "role": "Partner",
+            "organisation": "EdGrowth Advisors",
+            "location": "Panaji, Goa",
+            "about": "Advisory for education groups on acquisitions, market entry and growth. Work with promoters and school owners evaluating expansion into new cities."
+          },
+          "text": "Pilot failure is usually a sponsor problem. If the academic head is not the sponsor, the pilot has no owner.",
+          "commentedDaysAgo": 7.4
+        },
+        {
+          "author": {
+            "name": "Ritu Sharma",
+            "profileUrl": "https://demo.invalid/in/ritu-sharma-demo",
+            "headline": "Board Member & Trustee, Vidya Foundation | Four schools",
+            "role": "Trustee",
+            "organisation": "Vidya Foundation",
+            "location": "Lucknow, Uttar Pradesh",
+            "about": "Trustee of an education foundation running four schools for first-generation learners. Member of the foundation's finance and audit committee."
+          },
+          "text": "Pilots need a board-approved success metric before they start. Otherwise nobody owns the outcome.",
+          "commentedDaysAgo": 10.5
+        },
+        {
+          "author": {
+            "name": "Tanya Grover",
+            "profileUrl": "https://demo.invalid/in/tanya-grover-demo",
+            "headline": "Fitness Coach & Nutritionist",
+            "role": "Fitness Coach",
+            "organisation": "Independent",
+            "location": "New Delhi",
+            "about": "Strength coaching and nutrition plans for busy professionals. Interested in productivity and business growth content."
+          },
+          "text": "Great post, saving this for the sales folks I know. Very useful breakdown.",
+          "commentedDaysAgo": 8.9
+        }
+      ]
+    }
+  ]
+}

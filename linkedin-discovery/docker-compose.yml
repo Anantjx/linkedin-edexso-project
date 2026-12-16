@@ -1,0 +1,22 @@
+# Local development stack. No auth, no TLS — binds to localhost only.
+# Production: docker compose -f docker-compose.prod.yml up -d --build
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      NODE_ENV: development
+      HOST: 0.0.0.0
+      PORT: "3000"
+      DATA_DIR: /app/data
+      RETENTION_DAYS: "30"
+    volumes:
+      - edxso-data:/app/data
+    init: true
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+volumes:
+  edxso-data:

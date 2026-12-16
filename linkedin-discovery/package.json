@@ -1,0 +1,25 @@
+{
+  "name": "edxso-school-influencer-discovery",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Phrase → LinkedIn post discovery → commenter extraction → AI analysis → ranked school-ecosystem influencers.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "cli": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "education",
+    "k12",
+    "linkedin",
+    "influencer-discovery",
+    "embeddings",
+    "ranking"
+  ],
+  "license": "MIT"
+}
